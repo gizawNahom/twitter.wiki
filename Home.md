@@ -1,3 +1,3 @@
 Welcome to the Twitter wiki!
 
-* Acceptance Tests
+* [Acceptance Tests](https://github.com/gizawNahom/twitter/wiki/Acceptance-Tests)
