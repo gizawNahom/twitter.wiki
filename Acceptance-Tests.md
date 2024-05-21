@@ -36,6 +36,7 @@
   * Needs to exist
 * Only authorized user can create a chat
 * Chat must be created using the username
+* Username must exist
 * Username
   * must be greater than 4 characters
   * Can only contain letters, numbers and underscores
