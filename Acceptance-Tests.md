@@ -37,10 +37,7 @@
 * Only authorized user can create a chat
 * Chat must be created using the username
 * Username must exist
-* Username
-  * must be greater than 4 characters
-  * Can only contain letters, numbers and underscores
-  * must not be greater than 15 characters
+* Username must be valid
 
 ## Read Messages
 
@@ -51,6 +48,19 @@
 * List of chats
   * Must be paginated
 * Chat must exist to be read
+
+## Get users using username
+
+* Username must be valid
+* Results must be paginated
+* Returned users must not contain user id
+* Requires authentication
+
+## Valid username
+
+* must be greater than 4 characters
+* Can only contain letters, numbers and underscores
+* must not be greater than 15 characters
 
 ## Pagination constraints
 
